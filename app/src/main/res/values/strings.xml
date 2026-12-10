@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Карточка города</string>
+
+    <string name="main_title">Введите данные города</string>
+    <string name="city_name_hint">Название города</string>
+    <string name="population_hint">Население</string>
+
+    <string name="open_city">Открыть карточку</string>
+    <string name="open_map">Открыть на карте</string>
+
+    <string name="city_card_title">Информация о городе</string>
+    <string name="city_name_template">Город: %1$s</string>
+    <string name="population_template">Население: %1$d человек</string>
+
+    <string name="back_button">Вернуться</string>
+
+    <string name="error_city">Введите название города</string>
+    <string name="error_population">Введите население числом</string>
+    <string name="map_error">Не найдено приложение для открытия карты</string>
+</resources>
